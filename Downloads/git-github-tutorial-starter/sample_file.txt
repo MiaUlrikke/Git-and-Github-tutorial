@@ -1,0 +1,4 @@
+Hello Git!
+
+This is a sample file.
+You will modify this file during the tutorial.
